@@ -1,0 +1,52 @@
+/* --- Navbar Customization --- */
+
+/* Change the background and add a bottom border */
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 3px solid #d90429; /* Red accent matching your footer */
+    padding: 0.8rem 1rem;
+}
+
+/* Style the Brand/Logo */
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #1a1a1a !important;
+}
+
+/* Navbar Link Hover Effects */
+.nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #d90429 !important;
+}
+
+/* Style the Search Button to match the theme */
+.btn-outline-success {
+    color: #d90429;
+    border-color: #d90429;
+}
+
+.btn-outline-success:hover {
+    background-color: #d90429;
+    border-color: #d90429;
+    color: white;
+}
+
+/* Ensure dropdowns align nicely */
+.dropdown-menu {
+    border-top: 3px solid #d90429;
+    border-radius: 0;
+}
+
+/* Adjust the Toggle Button (Mobile) color */
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
